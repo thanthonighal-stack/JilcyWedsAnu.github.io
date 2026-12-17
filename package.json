@@ -1,0 +1,8 @@
+{
+  "name": "jilcy-anu-wedding",
+  "version": "1.0.0",
+  "description": "Animated wedding invitation for Jilcy & Anu",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.19.2" }
+}

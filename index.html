@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jilcy & Anu – Wedding Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500;1,700&family=Pinyon+Script&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="intro">
+  <div class="env" id="env"><div class="back"></div><div class="card">Jilcy<br>&amp; Anu</div><div class="front"></div><div class="flap"></div><div class="seal">♥</div></div>
+  <p>You’re invited to a wedding</p>
+  <button id="openBtn" type="button">Open the invitation</button>
+</div>
+
+<div class="fx" id="fx" aria-hidden="true"></div>
+
+<nav aria-label="Sections">
+  <span class="brand">J ♥ A</span>
+  <a href="#home" class="on"><b>🌸</b><span>Home</span></a>
+  <a href="#families"><b>💑</b><span>Families</span></a>
+  <a href="#dates"><b>💌</b><span>Dates</span></a>
+  <a href="#countdown"><b>⏳</b><span>Countdown</span></a>
+  <a href="#game"><b>🎮</b><span>Play</span></a>
+</nav>
+
+<section class="hero" id="home">
+  <div class="bunting" id="bunting" aria-hidden="true"></div>
+  <div class="bg" id="hero-bg"></div>
+  <div class="in">
+    <div class="ribbon">We’re getting married</div>
+    <div class="arch-frame">
+      <span class="fl tl">🌺</span><span class="fl tr">🌺</span>
+      <h1 class="names" aria-label="Jilcy and Anu">
+        <span class="w" data-t="Jilcy"></span>
+        <span class="w amp" data-t="&amp;"></span>
+        <span class="w" data-t="Anu"></span>
+      </h1>
+      <p class="lead">Together with our families, we invite you to celebrate with us</p>
+    </div>
+    <div class="dates"><b>26 Dec · Betrothal</b><b>31 Dec · Marriage</b></div>
+    <a class="down" href="#families" aria-label="Scroll down">⌄</a>
+  </div>
+</section>
+
+<section id="families">
+  <div class="splash a"></div><div class="splash b"></div>
+  <div class="wrap">
+    <h2 class="rv">Our Families</h2>
+    <div class="orn rv">❦</div>
+    <div class="arch rv" id="arch"></div>
+    <div class="pair">
+      <div class="pcard rv">
+        <span class="role">The Bride</span>
+        <h3>Jilcy Jose</h3>
+        <p>D/o T. V. Jose &amp; Elsy Jose</p>
+        <p class="home">Thelakkaden House<br>Mankuzhy</p>
+      </div>
+      <div class="pcard rv">
+        <span class="role">The Groom</span>
+        <h3>Anu Poulose</h3>
+        <p>S/o Poulose &amp; Beena Poulose</p>
+        <p class="home">Karottapuram House<br>Kaippattoor</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="dates">
+  <div class="splash c"></div>
+  <div class="wrap">
+    <h2 class="rv">Save the Dates</h2>
+    <div class="orn rv">❦</div>
+    <p class="sub rv">Your presence and blessings will make our days complete.</p>
+    <div class="cards">
+      <article class="ev rv">
+        <header><h3>Betrothal</h3></header>
+        <div class="body">
+          <div class="big">26</div>
+          <p class="sub">December 2026 · Saturday</p>
+          <span class="time">🕦 11:30 am</span>
+          <p class="venue">Holy Family Church<small>Mankuzhy</small></p>
+          <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/place/Holy+Family+Syro-Malabar+Church,+Mankuzhy/@10.1747973,76.4651637,16.25z/data=!4m6!3m5!1s0x3b07fd436c80b079:0x991f089988dce9c5!8m2!3d10.1736013!4d76.4697178!16s%2Fg%2F1tfb0f7v">📍 Open map</a>
+        </div>
+      </article>
+      <article class="ev m rv">
+        <header><h3>Marriage</h3></header>
+        <div class="body">
+          <div class="big">31</div>
+          <p class="sub">December 2026 · Thursday</p>
+          <span class="time">🕥 10:30 am</span>
+          <p class="venue">Our Lady of Dolours Syro-Malabar Church<small>Kaippattoor</small></p>
+          <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/place/Our+Lady+of+Dolours+Syro+Malabar+Church+Kaippattoor/@10.174996,76.4451721,17z/data=!3m1!4b1!4m6!3m5!1s0x3b0807f30293c615:0xbdb40a1f301fbd18!8m2!3d10.174996!4d76.447747!16s%2Fg%2F1ts_50kr">📍 Open map</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="countdown">
+  <div class="wrap">
+    <h2 class="rv">Counting Down</h2>
+    <div class="orn rv">❦</div>
+    <p class="sub rv">Until we say “I do”</p>
+    <div class="count rv">
+      <div><strong id="cd">--</strong><span>days</span></div>
+      <div><strong id="ch">--</strong><span>hours</span></div>
+      <div><strong id="cm">--</strong><span>mins</span></div>
+      <div><strong id="cs">--</strong><span>secs</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="game">
+  <div class="splash b"></div>
+  <div class="wrap">
+    <h2 class="rv">Catch the Love</h2>
+    <div class="orn rv">❦</div>
+    <p class="sub rv">Help the bride and groom collect hearts while you wait</p>
+    <div class="game rv">
+      <div class="hud"><span>💖 <span id="score">0</span></span><span>⏱ <span id="time">30</span>s</span><span>Best <span id="best">0</span></span></div>
+      <div class="stage">
+        <canvas id="cv" width="560" height="420" aria-label="Heart catching game"></canvas>
+        <div class="ov" id="ov">
+          <h3 id="ovT">Ready?</h3>
+          <p id="ovP">Slide the basket to catch hearts. Golden ones are worth 5. Dodge the storm clouds!</p>
+          <button class="btn" id="play" type="button">Start playing</button>
+        </div>
+      </div>
+      <p class="hint">Drag or move to steer · Arrow keys also work</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p class="sub">With love and blessings</p>
+  <p class="names"><span>Jilcy</span> <span class="hh">♥</span> <span>Anu</span></p>
+  <p class="sub">We can’t wait to celebrate with you.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
